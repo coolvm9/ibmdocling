@@ -1,0 +1,13 @@
+# Optional performance optimizations for Docling + Granite Vision Pipeline
+# These dependencies provide performance improvements but are not required for basic functionality
+
+# Flash Attention 2 - Faster transformer inference (requires CUDA and specific installation)
+# Installation instructions:
+# 1. Ensure you have CUDA toolkit installed
+# 2. Install with: pip install flash-attn --no-build-isolation
+# 3. Or use pre-built wheels: pip install flash-attn --find-links https://github.com/Dao-AILab/flash-attention/releases
+flash-attn>=2.0.0
+
+# Other performance optimizations
+# ninja>=1.10.0  # Faster compilation for certain operations
+# xformers>=0.0.20  # Alternative attention implementations
